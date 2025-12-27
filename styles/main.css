@@ -1,6 +1,6 @@
 body{
   font-family: Arial, Helvetica, sans-serif;
-  color: white;
+  color: white; 
 }
 
 .main-page{
@@ -15,11 +15,11 @@ body{
 
 .todo-paper{
   max-width: 1000px;
+  height: 550px;
   flex-grow: 1;
   border: 7px solid darkred;
   background-color: rgba(139, 0, 0, 0.5);
   border-radius: 5px;
-
 
 }
 
@@ -80,11 +80,18 @@ body{
 
 .todo-grid{
   display: grid;
+  height:340px;
   grid-template-columns:2fr 2fr 1fr 1fr;
   column-gap: 10px;
-  row-gap: 10px;
-  align-items:center;
+  row-gap: 1px;
+  justify-items: center;
+  align-items: start;
   padding: 10px;
+  overflow-y: auto; 
+}
+
+.todo-grid::-webkit-scrollbar {
+  display: none;
 }
 
 .remove-button{
